@@ -2,8 +2,6 @@
 node_modules/
 
 # Environment variables
-.env
-.env.*
 !.env.example
 
 # Logs
@@ -24,9 +22,9 @@ coverage/
 Thumbs.db
 
 # Editor files
-.vscode/
 .idea/
 
 # Temporary files
 *.tmp
 *.temp
+config.bat
